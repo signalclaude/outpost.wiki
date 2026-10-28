@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> ## This documents an archived project.
+>
+> `outpost` is a single-user CLI with a local stdio MCP server. It is no longer
+> maintained, and this wiki is kept only as a record of its final state.
+>
+> Its successor is **[OutPost2](https://github.com/BrewingCoder/outpost2)** — a
+> self-hosted, multi-user server with *named* connections, built for the case this CLI
+> could not serve: reaching several unrelated Microsoft tenants conversationally from a
+> phone. It is a rewrite and shares no code, so nothing on this wiki applies to it.
+
 # Outpost
 
 Your outpost to Outlook — from the terminal.
